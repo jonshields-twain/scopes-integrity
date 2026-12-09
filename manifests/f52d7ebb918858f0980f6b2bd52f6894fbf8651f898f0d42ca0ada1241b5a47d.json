@@ -1,0 +1,687 @@
+{
+  "canonicalization": "sort entries by (venue, ticker); each -> JSON.stringify([venue, ticker, desk, cadence]); join \"\\n\"; sha256",
+  "contractCount": 113,
+  "contractSet": [
+    [
+      "kalshi",
+      "KXCPI-26DEC-T-0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26DEC-T0.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T-0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T-0.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T-0.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26NOV-T0.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T-0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T0.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPI-26OCT-T1.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T3.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T4.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26DEC-T5.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T3.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.1",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.2",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.3",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.4",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.5",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.6",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.7",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.8",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T4.9",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXCPIYOY-26NOV-T5.0",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXFED-26DEC-T3.50",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXRECSSNBER-26",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "kalshi",
+      "KXRECSSNBER-27",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "polymarket",
+      "0x0104e2d0905f13729fb48fa19d3a9dc703000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x010a6aa46337a50797727e4b7ba8cbc9d7000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x010fe8252e04bbf1e44d952d1c00e36027000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x011d9b32696b0f4c86d2895593e31586f1000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x012e673bdd85bf498ede89542e1da3e07d000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0132b2d9528943bb53047e9cd937c1b6b4000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0135a7b73f741cd5e6c5240636f4fa63b8000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0143b834ed37638f8f930f38a5830cc6b7000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0145261703072aaf143a994c41e184ab69000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0153f932813f67d70b339b4b972cfc046f000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01749c51ca2483367045883c9c9bef08ec000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0177a0d2578b49215dc160af4a508f46cb000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x017d72949e0d9d863cfeca53a5d28b4249000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x0183882cf0b1dd2af0af03eefbaa2d7031000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01b6572be1ef8d9180bb28f25c783ad14b000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01bd8614be44fcd99a612d38c19fb425cb000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01bdf56966f16ca6a534ee6b698b6f29e2000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01d53744d69828caedcae7160788f23e44000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01d664e597c4570ff7214d387c16f5d29b000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01ef80789c315a880f688deb656b86adbc000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01f83a03993864995bd70cfad4d36b7a79000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x01fff641a9701e1b8806365a3d583708bd000000000000000000000000000000",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x1297fd298649f76fb7e27f32e9f9f571b6252bec4a09064d817529d5cbe7d268",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x17541d488a555c56fe0fda81e3065a6efbbf7c15498f05a4871c8dc8a9d21c9d",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x2202ce976781476f182b9f4255803ca5d2e36da01b2f201f23368492ca5fdbbe",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x3407f91ec33975dff75a9ef4054d40d1bf73a64fbb09a4b40026639f46f8a577",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "polymarket",
+      "0x47bd31382ec9400e4de17f9b216210d43d49ad14826e6023aade51b537577be8",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0x556809a6ac69e47d29667c979b3141d7b1d4ded88fe7e7b6cf2421ce48ba30f0",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xa6e1b78490a944f4655126e2b962986ef6d52e7822265cfbab86e6f921f5fd01",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xab0153f7f4cecdee65205a46b90e648db0155f6e70985c42abc8b9abad7e96b8",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xb696dfafe5e78248a4c75d078a45003a6604f9e967dca68277ad18ab2d4c3c03",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xd4e77ba6f29fc093509d24f508631abd445ecf506bbdc9c4c80e60256a318527",
+      "Rates",
+      "Each ingest"
+    ],
+    [
+      "polymarket",
+      "0xd8e9e3d010ed1a9d7b4b59f6ab6d12d3278d8f44a13e03ad4b078eaad8639895",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xea5cc5bc75f4d431c491ab26833c1c1dec8dc641bda2fb0fbcabcfa3c4320e21",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xf85cd4d07332f1ffa4322bac3db26639447ce88c464b8afc0d3fcad5b1cb9981",
+      "Crypto",
+      "When live"
+    ],
+    [
+      "polymarket",
+      "0xfdc73f10edf0266756686f35b5712cffa828b0940fc015e0426c76c934c2105d",
+      "Rates",
+      "Each ingest"
+    ]
+  ],
+  "effectiveFrom": "2026-12-07T00:05:16.742+00:00",
+  "manifestHash": "f52d7ebb918858f0980f6b2bd52f6894fbf8651f898f0d42ca0ada1241b5a47d",
+  "methodologyVersion": "coverage-v1"
+}
